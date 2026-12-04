@@ -13,6 +13,7 @@ line, no wasted setup: the event, the absurd detail, the punchline.
 import os
 
 # The headline: one line, 102 characters, inside the 199 gate.
+# Verified by running main.py: the line is written verbatim to /output/entry.txt.
 LINE = "Crypto Dies Peacefully at 89, Survived by 40,000 Obituaries and One Guy Still Screaming 'Buy the Dip'."
 
 assert 1 <= len(LINE) <= 199, f"line length {len(LINE)} outside gate 1..199"
